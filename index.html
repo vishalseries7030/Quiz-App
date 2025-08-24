@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quizopía - Your Gateway to Trivia Nirvana</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="logo">QUIZOPÍA</h1>
+            <p class="tagline">Your Gateway to Trivia Nirvana!</p>
+        </header>
+        
+        <div class="main-content">
+            <section class="random-quiz">
+                <h2 class="section-title">
+                    <i class="fas fa-dice"></i> RANDOM QUIZ
+                </h2>
+                <p class="play-text">PLAY, LEARN AND ENJOY!</p>
+                <button class="play-button">START RANDOM QUIZ</button>
+            </section>
+            
+            <div class="categories">
+                <div class="category-card" data-category="history">
+                    <div class="category-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3 class="category-title">INDIA! HISTORY</h3>
+                    <p class="category-desc">Explore the rich history of India</p>
+                    <button class="start-btn">Start Quiz</button>
+                </div>
+                
+                <div class="category-card" data-category="general">
+                    <div class="category-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3 class="category-title">GENERAL KNOWLEDGE</h3>
+                    <p class="category-desc">Test your knowledge on various topics</p>
+                    <button class="start-btn">Start Quiz</button>
+                </div>
+                
+                <div class="category-card" data-category="science">
+                    <div class="category-icon">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 class="category-title">SCIENCE</h3>
+                    <p class="category-desc">Discover the wonders of science</p>
+                    <button class="start-btn">Start Quiz</button>
+                </div>
+                
+                <div class="category-card" data-category="math">
+                    <div class="category-icon">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3 class="category-title">MATHEMATICS</h3>
+                    <p class="category-desc">Challenge your math skills</p>
+                    <button class="start-btn">Start Quiz</button>
+                </div>
+                
+                <div class="category-card" data-category="geography">
+                    <div class="category-icon">
+                        <i class="fas fa-map-marked-alt"></i>
+                    </div>
+                    <h3 class="category-title">INDIAN GEOGRAPHY</h3>
+                    <p class="category-desc">Explore the diverse geography of India</p>
+                    <button class="start-btn">Start Quiz</button>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Quizopía - Your Gateway to Trivia Nirvana</p>
+        </footer>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div class="quiz-modal" id="quizModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modalTitle">Quiz Title</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="question-container">
+                    <h3 id="question">Question will appear here</h3>
+                    <div class="options" id="options">
+                        <!-- Options will be inserted here by JavaScript -->
+                    </div>
+                </div>
+                <div class="score-container">
+                    <p>Score: <span id="score">0</span></p>
+                    <p>Question: <span id="currentQuestion">1</span>/<span id="totalQuestions">5</span></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button id="nextButton" class="next-btn">Next Question</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
